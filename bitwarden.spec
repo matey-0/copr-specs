@@ -1,5 +1,5 @@
 Name:           bitwarden
-Version:        2026.11.1                                                                                                                                   
+Version:        2026.11.2                                                                                                                                   
 Release:        1%{?dist}                                                                                                                                      
 Summary:        Bitwarden Desktop (Repackaged)                                                                                                                 
 License:        GPLv3
